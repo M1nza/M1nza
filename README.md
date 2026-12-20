@@ -3,7 +3,7 @@
 **AI Engineering · Data Science · Machine Learning · Software Engineering**<br>
 **MSc Data Science, Heriot-Watt University** · Dubai, United Arab Emirates
 
-I’m an **Artificial Intelligence Intern at Moro Hub**. I develop AI applications from data preparation and modelling through API integration, deployment and evaluation. My work includes local LLM systems with verifiable answers, explainable machine learning and software that makes analytical results easier to use.
+I develop AI applications from data preparation and modelling through API integration, deployment and evaluation. My work includes local LLM systems with verifiable answers, explainable machine learning and software that makes analytical results easier to use.
 
 **[Explore my portfolio](https://m1nza.github.io/website/)** · [LinkedIn](https://www.linkedin.com/in/minza-sadiq/)
 
