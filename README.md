@@ -5,7 +5,7 @@
 
 I’m an **Artificial Intelligence Intern at Moro Hub**. I develop AI applications from data preparation and modelling through API integration, deployment and evaluation. My work includes local LLM systems with verifiable answers, explainable machine learning and software that makes analytical results easier to use.
 
-**[Explore my portfolio](https://m1nza.github.io/website/)** · [Selected projects](#selected-public-projects) · [LinkedIn](https://www.linkedin.com/in/minza-sadiq/)
+**[Explore my portfolio](https://m1nza.github.io/website/)** · [LinkedIn](https://www.linkedin.com/in/minza-sadiq/)
 
 ## Engineering standouts
 
@@ -27,12 +27,6 @@ I’m an **Artificial Intelligence Intern at Moro Hub**. I develop AI applicatio
 - **Artificial Intelligence Intern · Moro Hub** — Developed and evaluated on-premises document AI, including LLM integration, retrieval, verification, governance controls and regression testing.
 - **Freelance Web Developer & Administrator · JAiD Solutions** — Developed and maintained the company website, implemented functionality and content updates, and worked with leadership to deliver changes.
 - **Software Engineer Intern · Regional Technologies** — Developed Django and Flutter application features and integrated AI-assisted car design generation alongside authentication and order workflows.
-
-## Education
-
-- **MSc Data Science · Heriot-Watt University, Dubai** · 2025–2026<br>
-  Dissertation · *Explainable Machine Learning Models for Cardiovascular Risk Prediction*
-- **BSc Computer Science · University of Calicut** · 2022–2025
 
 ## Connect
 
