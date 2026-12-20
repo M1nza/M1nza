@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="1120" height="294" alt="Intelligence, engineered.">
+  <img src="./assets/banner-light.svg" alt="Intelligence, engineered.">
 </picture>
 
 **AI Engineering · Data Science · Machine Learning · Software Engineering**<br>
